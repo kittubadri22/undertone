@@ -63,7 +63,7 @@ function Home() {
           <span className="text-gradient">where no one thinks to look</span>
         </h1>
         <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
-          CipherVeil embeds secret text into the raw bits of images and audio
+          Undertone embeds secret text into the raw bits of images and audio
           files. Share the file — the message rides silently inside.
         </p>
 
