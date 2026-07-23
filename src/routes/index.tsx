@@ -41,7 +41,7 @@ function Home() {
             <Eye className="h-4 w-4 text-primary" />
           </div>
           <span className="font-mono uppercase tracking-widest text-sm">
-            Cipher<span className="text-primary">Veil</span>
+            Under<span className="text-primary">tone</span>
           </span>
         </div>
         <a
