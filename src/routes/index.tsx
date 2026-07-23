@@ -8,13 +8,13 @@ import { encodeAudio, decodeAudio } from "@/lib/stego-audio";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "CipherVeil — Image & Audio Steganography Toolkit" },
+      { title: "Undertone — Image & Audio Steganography Toolkit" },
       {
         name: "description",
         content:
           "Hide secret messages inside images and WAV audio files, or extract concealed text from stego files. All processing runs privately in your browser.",
       },
-      { property: "og:title", content: "CipherVeil — Steganography Toolkit" },
+      { property: "og:title", content: "Undertone — Steganography Toolkit" },
       {
         property: "og:description",
         content:
@@ -41,7 +41,7 @@ function Home() {
             <Eye className="h-4 w-4 text-primary" />
           </div>
           <span className="font-mono uppercase tracking-widest text-sm">
-            Cipher<span className="text-primary">Veil</span>
+            Under<span className="text-primary">tone</span>
           </span>
         </div>
         <a
@@ -63,7 +63,7 @@ function Home() {
           <span className="text-gradient">where no one thinks to look</span>
         </h1>
         <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
-          CipherVeil embeds secret text into the raw bits of images and audio
+          Undertone embeds secret text into the raw bits of images and audio
           files. Share the file — the message rides silently inside.
         </p>
 
@@ -121,7 +121,7 @@ function Home() {
       </section>
 
       <footer className="relative z-10 mx-auto max-w-6xl px-6 py-8 text-center text-xs font-mono uppercase tracking-widest text-muted-foreground border-t border-border">
-        CipherVeil · steganography demo · handle sensitive data at your own risk
+        Undertone · steganography demo · handle sensitive data at your own risk
       </footer>
     </div>
   );
