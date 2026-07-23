@@ -87,7 +87,7 @@ function Home() {
       </section>
 
       {/* Toolkit */}
-      <section id="toolkit" className="relative z-10 mx-auto max-w-3xl px-6 pb-24">
+      <section id="toolkit" className="relative z-10 mx-auto max-w-3xl px-4 sm:px-6 pb-20 sm:pb-24">
         <div className="mb-6 flex items-center justify-center gap-2">
           <TabBtn active={tab === "image"} onClick={() => setTab("image")}>
             <ImageIcon className="h-4 w-4" /> Image
@@ -120,7 +120,7 @@ function Home() {
         )}
       </section>
 
-      <footer className="relative z-10 mx-auto max-w-6xl px-6 py-8 text-center text-xs font-mono uppercase tracking-widest text-muted-foreground border-t border-border">
+      <footer className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 py-6 sm:py-8 text-center text-[10px] sm:text-xs font-mono uppercase tracking-widest text-muted-foreground border-t border-border">
         Undertone · steganography demo · handle sensitive data at your own risk
       </footer>
     </div>
