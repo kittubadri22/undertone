@@ -8,13 +8,13 @@ import { encodeAudio, decodeAudio } from "@/lib/stego-audio";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "CipherVeil — Image & Audio Steganography Toolkit" },
+      { title: "Undertone — Image & Audio Steganography Toolkit" },
       {
         name: "description",
         content:
           "Hide secret messages inside images and WAV audio files, or extract concealed text from stego files. All processing runs privately in your browser.",
       },
-      { property: "og:title", content: "CipherVeil — Steganography Toolkit" },
+      { property: "og:title", content: "Undertone — Steganography Toolkit" },
       {
         property: "og:description",
         content:
