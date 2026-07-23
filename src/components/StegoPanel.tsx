@@ -73,7 +73,7 @@ export function StegoPanel({
   };
 
   return (
-    <div className="rounded-2xl border border-border bg-card/60 backdrop-blur-sm p-6 md:p-8">
+    <div className="rounded-2xl border border-border bg-card/60 backdrop-blur-sm p-4 sm:p-6 md:p-8">
       {/* Tabs */}
       <div className="inline-flex rounded-lg border border-border bg-background/50 p-1 mb-6">
         {(["encode", "decode"] as Mode[]).map((m) => (
