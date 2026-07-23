@@ -35,20 +35,20 @@ function Home() {
       <div className="absolute inset-0 bg-grid pointer-events-none" />
 
       {/* Nav */}
-      <header className="relative z-10 mx-auto max-w-6xl px-6 py-6 flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <div className="h-8 w-8 rounded-md bg-primary/20 border border-primary/60 grid place-items-center glow-primary">
+      <header className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 py-5 sm:py-6 flex items-center justify-between gap-3">
+        <div className="flex items-center gap-2 min-w-0">
+          <div className="h-8 w-8 shrink-0 rounded-md bg-primary/20 border border-primary/60 grid place-items-center glow-primary">
             <Eye className="h-4 w-4 text-primary" />
           </div>
-          <span className="font-mono uppercase tracking-widest text-sm">
+          <span className="font-mono uppercase tracking-widest text-xs sm:text-sm truncate">
             Under<span className="text-primary">tone</span>
           </span>
         </div>
         <a
           href="#toolkit"
-          className="text-xs font-mono uppercase tracking-widest text-muted-foreground hover:text-foreground"
+          className="text-[10px] sm:text-xs font-mono uppercase tracking-widest text-muted-foreground hover:text-foreground shrink-0"
         >
-          Launch toolkit ↓
+          Launch <span className="hidden sm:inline">toolkit</span> ↓
         </a>
       </header>
 
