@@ -53,21 +53,21 @@ function Home() {
       </header>
 
       {/* Hero */}
-      <section className="relative z-10 mx-auto max-w-6xl px-6 pt-12 pb-20 text-center">
-        <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card/50 px-3 py-1 text-xs font-mono uppercase tracking-widest text-muted-foreground">
+      <section className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 pt-8 sm:pt-12 pb-16 sm:pb-20 text-center">
+        <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card/50 px-3 py-1 text-[10px] sm:text-xs font-mono uppercase tracking-widest text-muted-foreground">
           <span className="h-1.5 w-1.5 rounded-full bg-primary animate-pulse" />
           100% in-browser · no upload
         </div>
-        <h1 className="mt-6 text-5xl md:text-7xl font-bold tracking-tight leading-[1.05]">
+        <h1 className="mt-6 text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[1.05]">
           Hide messages{" "}
           <span className="text-gradient">where no one thinks to look</span>
         </h1>
-        <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
+        <p className="mt-5 sm:mt-6 max-w-2xl mx-auto text-base sm:text-lg text-muted-foreground">
           Undertone embeds secret text into the raw bits of images and audio
           files. Share the file — the message rides silently inside.
         </p>
 
-        <div className="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+        <div className="mt-8 sm:mt-10 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 max-w-3xl mx-auto">
           <Feature
             icon={<ShieldCheck className="h-4 w-4" />}
             title="Fully private"
