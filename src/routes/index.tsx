@@ -121,7 +121,7 @@ function Home() {
       </section>
 
       <footer className="relative z-10 mx-auto max-w-6xl px-6 py-8 text-center text-xs font-mono uppercase tracking-widest text-muted-foreground border-t border-border">
-        CipherVeil · steganography demo · handle sensitive data at your own risk
+        Undertone · steganography demo · handle sensitive data at your own risk
       </footer>
     </div>
   );
