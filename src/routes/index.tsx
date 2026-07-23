@@ -14,11 +14,11 @@ export const Route = createFileRoute("/")({
         content:
           "Hide secret messages inside images and WAV audio files, or extract concealed text from stego files. All processing runs privately in your browser.",
       },
-      { property: "og:title", content: "Undertone — Steganography Toolkit" },
+      { property: "og:title", content: "Undertone — Image & Audio Steganography Toolkit" },
       {
         property: "og:description",
         content:
-          "Conceal and reveal secret text inside images and audio, right in your browser.",
+          "Hide secret messages inside images and WAV audio files, or extract concealed text from stego files. All processing runs privately in your browser.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

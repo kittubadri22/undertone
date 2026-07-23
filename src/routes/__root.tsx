@@ -78,13 +78,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "author", content: "Undertone" },
+      { title: "Undertone — Image & Audio Steganography Toolkit" },
+      { property: "og:title", content: "Undertone — Image & Audio Steganography Toolkit" },
+      { name: "twitter:title", content: "Undertone — Image & Audio Steganography Toolkit" },
+      { name: "description", content: "Hide secret messages inside images and WAV audio files, or extract concealed text from stego files. All processing runs privately in your browser." },
+      { property: "og:description", content: "Hide secret messages inside images and WAV audio files, or extract concealed text from stego files. All processing runs privately in your browser." },
+      { name: "twitter:description", content: "Hide secret messages inside images and WAV audio files, or extract concealed text from stego files. All processing runs privately in your browser." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/0ca4d8ab-e69e-48d4-8266-97788567a523/id-preview-9e461737--2d42213d-8b33-4d21-bded-a20bae286d9b.lovable.app-1784812451187.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/0ca4d8ab-e69e-48d4-8266-97788567a523/id-preview-9e461737--2d42213d-8b33-4d21-bded-a20bae286d9b.lovable.app-1784812451187.png" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:type", content: "website" },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
