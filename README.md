@@ -1,26 +1,33 @@
-# Secret Keeper
+# Undertone | Digital Steganography Platform
 
-i want to make a website of stegnography containing image and audio stegnography. i have the python code which enodes and decodes the image,audio.make an interface where user can upload an image and enter the text to hidden and the can download the new image which has hidden text.same follows for audio.you are the best website designer in the world .design me the website as per my requirements given above.i have included the python code.
+**Concealing information within digital media through steganography.**
 
-This project was built with [Lovable](https://lovable.dev).
+Undertone is a web-based steganography application that enables users to embed secret messages within image and audio files and retrieve them when required.
 
-**Live app**: https://undertone.lovable.app
+## Key Features
+- Image-based message embedding and extraction.
+- Audio-based message embedding and extraction.
+- Simple and intuitive user interface.
+- Secure handling of hidden information.
 
-## Build with Lovable
+## Technology Stack
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/2d42213d-8b33-4d21-bded-a20bae286d9b).
+## Installation
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
+git clone https://github.com/kittubadri22/undertone.git
+cd undertone
+npm install
 npm run dev
 ```
+
+## Live Application
+https://undertone-black.vercel.app/
+
+---
+
+*Undertone — Making invisible communication possible.*
